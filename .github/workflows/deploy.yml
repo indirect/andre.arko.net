@@ -6,8 +6,6 @@ on:
       - main
   workflow_dispatch:
   pull_request:
-  schedule:
-    - cron: 5 4 * * *
 
 permissions:
   contents: read
@@ -32,7 +30,7 @@ jobs:
             git@github.com:indirect/drafts.arko.net.git
           ssh_private_key:
             ${{ secrets.DRAFTS_SSH_DEPLOY_KEY }}
-    
+
   build:
     runs-on: ubuntu-latest
     env:
