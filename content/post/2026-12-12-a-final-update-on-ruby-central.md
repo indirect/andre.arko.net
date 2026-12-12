@@ -16,6 +16,6 @@ I sincerely hope Ruby Central never decides another Ruby project is "critically 
 
 This series of events has been a true wake-up call for me, demonstrating that the Ruby community no longer has stewards who prioritize the well-being of the community, or follow the [mission, vision, and values](https://github.com/rubycentral/board/blob/38904a634d5993e244911087efdaa54811d2d516/VISION_MISSON_VALUES.md) that Ruby Together once championed.
 
-I do not plan to engage with Ruby Central again in the future. More than a year of Ruby Central's responses to community feedback has made it clear they do not believe they owe anyone an apology of any kind. As a result, I expect Ruby Central is still willing to take over other gems, even when they are violating a trademark, have no permission, offer no compensation, and cannot explain or justify their actions.
+I do not plan to engage with Ruby Central again in the future. More than a year of Ruby Central's responses to community feedback has made it clear they do not believe they owe anyone an apology of any kind. As a result, I expect Ruby Central is still willing to take over other gems, even if those actions violate trademarks, offer no compensation, and include no explanations.
 
 This seems like a good time to take a break, try some new things, and look for projects less encumbered by personal and corporate egos. See you around.
