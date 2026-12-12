@@ -12,7 +12,7 @@ With the legal threats settled, I look forward to Ruby Central's explanation of 
 
 During the takeover, Ruby Central claimed the Ruby Together merger gave them legal ownership of Bundler and RubyGems, but the [Ruby Together and Ruby Central Merger Agreement](/2025/09/25/bundler-belongs-to-the-ruby-community/merger-agreement.pdf) does not do that. With [no explanation provided by Ruby Central to this day](/2026/03/03/four-months-of-ruby-central-moving-ruby-backward/), we're forced to rely on [second- and third-hand reports of what happened](https://joel.drapper.me/p/rubygems-takeover/).
 
-I sincerely hope Ruby Central never decides another Ruby project is "critically important" to them, but if they do, it seems we can expect them to suddenly remove the existing maintainers, take over the project, and wait for the controversy to die down over time, just as they did with Bundler.
+I sincerely hope Ruby Central never decides another Ruby project is "critically important" to them, but if they do, I worry they will suddenly remove the existing maintainers, take over the project, and wait for the controversy to die down over time, just as they did with Bundler.
 
 This series of events has been a true wake-up call for me, demonstrating that the Ruby community no longer has stewards who prioritize the well-being of the community, or follow the [mission, vision, and values](https://github.com/rubycentral/board/blob/38904a634d5993e244911087efdaa54811d2d516/VISION_MISSON_VALUES.md) that Ruby Together once championed.
 
